@@ -1,0 +1,29 @@
+
+.box {
+  background-color:rgb(208, 228, 245);
+  width: 400px;
+  padding: 25px;
+  border-radius: 10px;
+  box-shadow: 2px 3px 10px rgba(42, 26, 26, 0.1);
+  border: 2px solid white;
+  position: relative;
+  margin-left: 600px;
+  margin-top: 200px;
+  height:330px
+}
+input{
+    width: 100%;
+    padding: 10px;
+}
+button{
+    width: 60%;
+    padding: 10px;
+}
+button:hover{
+background-color: skyblue;
+ transform :scale(1.03);
+}
+
+html{
+    background-color:#adc3ee;
+}
